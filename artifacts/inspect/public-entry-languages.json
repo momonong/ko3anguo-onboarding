@@ -1,0 +1,31 @@
+{
+  "checkedAt": "2026-11-28T05:29:13.494Z",
+  "clientLocale": "en-US",
+  "passed": true,
+  "entries": [
+    {
+      "choice": "default",
+      "lang": "vi",
+      "status": 200,
+      "url": "https://momonong.me/ko3anguo/"
+    },
+    {
+      "choice": "vi",
+      "lang": "vi",
+      "status": 200,
+      "url": "https://momonong.me/ko3anguo/?lang=vi#family"
+    },
+    {
+      "choice": "zh-TW",
+      "lang": "zh-TW",
+      "status": 200,
+      "url": "https://momonong.me/ko3anguo/?lang=zh-TW#family"
+    },
+    {
+      "choice": "en",
+      "lang": "en",
+      "status": 200,
+      "url": "https://momonong.me/ko3anguo/?lang=en#family"
+    }
+  ]
+}

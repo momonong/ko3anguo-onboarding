@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.cache/
+output/
+dist/
+node_modules/

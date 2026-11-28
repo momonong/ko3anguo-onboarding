@@ -1,0 +1,12 @@
+[project]
+name = "ko3anguo-onboarding"
+version = "0.1.0"
+description = "Media validation for the trilingual 2009 K.O.3an Guo reading guide"
+requires-python = ">=3.12"
+dependencies = [
+    "pillow>=12,<14",
+]
+
+[[tool.uv.index]]
+url = "https://pypi.org/simple"
+default = true
