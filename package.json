@@ -1,0 +1,13 @@
+{
+  "name": "ko3anguo-onboarding",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-site.mjs",
+    "inspect:media": "uv run --locked python scripts/inspect-media.py",
+    "inspect:browser": "node scripts/inspect-site.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

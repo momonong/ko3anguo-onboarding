@@ -1,0 +1,209 @@
+{
+  "vi": {
+    "guide": "Sổ tay xem phim",
+    "menu": "Mục lục",
+    "atlas": "Tra cứu nhân vật",
+    "skip": "Đến phần hướng dẫn",
+    "languages": "Ngôn ngữ",
+    "meta": "Đài Loan · 2009",
+    "heroTitle": [
+      "Chung Cực",
+      "Tam Quốc"
+    ],
+    "intro": "Một gương mặt, ba thế giới. Trước khi bước qua cổng Học viện Đông Hán, hãy gặp những người bạn đã đi cùng Tu đến tận đây.",
+    "start": "Bắt đầu đọc",
+    "photo": "Ngũ Hổ Tướng của Học viện Đông Hán",
+    "contents": "Trong sổ tay",
+    "chapters": [
+      "Ba thế giới song song",
+      "Lớp học ở Kim thời không",
+      "Gia đình ở Thiết thời không",
+      "Tam Quốc bỏ túi",
+      "Bước vào Ngân thời không"
+    ],
+    "chapter": "Chương",
+    "next": "Chương sau",
+    "prev": "Chương trước",
+    "worldsTitle": "Một vũ trụ, ba chiều không gian",
+    "worldsIntro": "Chạm vào từng chiều để xem ai sống ở đó.",
+    "worlds": [
+      "Kim thời không",
+      "Thiết thời không",
+      "Ngân thời không"
+    ],
+    "places": [
+      "Lớp Chung Cực",
+      "Nhà họ Hạ",
+      "Học viện Đông Hán"
+    ],
+    "worldNotes": [
+      "Uông Đại Đông, Vương Á Sắt và Đinh Tiểu Vũ gặp nhau ở đây. Hãy nhớ ba người bạn này trước khi họ sang Ngân thời không.",
+      "Tu dẫn dắt Đông Thành Vệ và tìm đến Hạ Thiên. Qua cánh cửa nối các chiều, Tu còn quen cả nhóm bạn của Đại Đông.",
+      "Đây là quê nhà của Lưu Bị, Quan Vũ và Trương Phi. Ở đây, những cái tên quen thuộc trong Tam Quốc thuộc về những học sinh thời nay."
+    ],
+    "atlasKicker": "Hồ sơ diễn viên",
+    "atlasTitle": "Mình đã gặp gương mặt này ở đâu?",
+    "atlasLead": "Chọn một diễn viên để đặt các vai cạnh nhau. Nhìn vào tên và chiều không gian để nhận ra người đang đứng trước mặt mình.",
+    "choose": "Chọn diễn viên",
+    "actor": "Diễn viên",
+    "card": "Thẻ nhận diện",
+    "source": "Nguồn ảnh",
+    "sources": "Nguồn đối chiếu (trang gốc có thể tiết lộ tình tiết về sau)",
+    "series": [
+      "Chung Cực Nhất Ban",
+      "Chung Cực Nhất Gia",
+      "Chung Cực Tam Quốc"
+    ],
+    "ensemble": [
+      "Những gương mặt ở lớp Chung Cực",
+      "Những gương mặt trong Chung Cực Nhất Gia",
+      "Ngũ Hổ Tướng của Học viện Đông Hán"
+    ],
+    "top": "Về đầu trang",
+    "progress": "Tiến độ đọc",
+    "footer": "Sổ tay xem Chung Cực Tam Quốc (2009)",
+    "sourceOpen": "Xem nguồn tư liệu",
+    "guideNav": "Chuyển chương",
+    "ending": "Đọc đoạn kết của phần phim này",
+    "wuxiongCaption": "Ngũ Hùng đứng hơi lệch sang phải, mặc áo hồng và váy kẻ.",
+    "liubeiCaption": "Lưu Bị là người mặc áo trắng, chắp tay ở bên trái."
+  },
+  "zh-TW": {
+    "guide": "觀前手冊",
+    "menu": "章節目錄",
+    "atlas": "分身圖鑑",
+    "skip": "跳至導讀正文",
+    "languages": "選擇語言",
+    "meta": "台灣 · 2009",
+    "heroTitle": [
+      "終極",
+      "三國"
+    ],
+    "intro": "同一張臉，三個世界。走進東漢書院以前，先認識一路陪脩走到這裡的朋友。",
+    "start": "開始閱讀",
+    "photo": "東漢書院的五虎將",
+    "contents": "手冊目錄",
+    "chapters": [
+      "三個平行時空",
+      "金時空的一班",
+      "鐵時空的一家",
+      "三國演義隨身讀",
+      "走進銀時空"
+    ],
+    "chapter": "章",
+    "next": "下一章",
+    "prev": "上一章",
+    "worldsTitle": "同一個宇宙，三個時空",
+    "worldsIntro": "點選時空，看看誰在那裡生活。",
+    "worlds": [
+      "金時空",
+      "鐵時空",
+      "銀時空"
+    ],
+    "places": [
+      "終極一班",
+      "夏家",
+      "東漢書院"
+    ],
+    "worldNotes": [
+      "汪大東、王亞瑟和丁小雨在這裡相識。先記住這三個朋友，再跟他們去銀時空。",
+      "脩在這裡帶領東城衛，找到夏天。也因為能穿越時空之門，他才認識金時空的大東等人。",
+      "這裡是劉備、關羽和張飛的家。在這裡，三國故事裡那些熟悉的名字屬於當代的學生。"
+    ],
+    "atlasKicker": "演員檔案",
+    "atlasTitle": "這張臉，在哪裡見過？",
+    "atlasLead": "點選演員，把不同時空的角色放在一起看。認得臉之後，再看名字，才知道眼前是哪一個人。",
+    "choose": "選擇演員",
+    "actor": "演員",
+    "card": "角色身分卡",
+    "source": "劇照來源",
+    "sources": "考據連結（原站可能提及後續劇情）",
+    "series": [
+      "終極一班",
+      "終極一家",
+      "終極三國"
+    ],
+    "ensemble": [
+      "芭樂高中的終極一班",
+      "《終極一家》群像",
+      "東漢書院的五虎將"
+    ],
+    "top": "回到頁首",
+    "progress": "閱讀進度",
+    "footer": "《終極三國》（2009）觀前手冊",
+    "sourceOpen": "查看考據資料",
+    "guideNav": "切換章節",
+    "ending": "讀這部前作的結局",
+    "wuxiongCaption": "畫面中央偏右，穿粉色襯衫及格裙。",
+    "liubeiCaption": "左側穿白衣、抱拳結拜的是劉備。"
+  },
+  "en": {
+    "guide": "Viewer’s field guide",
+    "menu": "Contents",
+    "atlas": "Cast atlas",
+    "skip": "Skip to the guide",
+    "languages": "Choose a language",
+    "meta": "Taiwan · 2009",
+    "heroTitle": [
+      "K.O.3an",
+      "Guo"
+    ],
+    "intro": "One familiar face. Three different worlds. Before you walk through the gates of Eastern Han Academy, meet the friends who got Xiu this far.",
+    "start": "Start reading",
+    "photo": "The Five Tiger Generals of Eastern Han Academy",
+    "contents": "In this guide",
+    "chapters": [
+      "Three parallel worlds",
+      "The Gold classroom",
+      "The Iron household",
+      "Three Kingdoms in brief",
+      "Into the Silver Dimension"
+    ],
+    "chapter": "Chapter",
+    "next": "Next chapter",
+    "prev": "Previous chapter",
+    "worldsTitle": "One universe, three parallel worlds",
+    "worldsIntro": "Choose a dimension to see who calls it home.",
+    "worlds": [
+      "Gold",
+      "Iron",
+      "Silver"
+    ],
+    "places": [
+      "The Ultimate Class",
+      "The Xia family",
+      "Eastern Han Academy"
+    ],
+    "worldNotes": [
+      "Wang Da Dong, Wang Ya Se and Ding Xiao Yu meet here. Get to know these three friends before they visit Silver.",
+      "Xiu leads Dong Cheng Wei here and seeks out Xia Tian. Crossing the Gate of Dimensions is how he came to know Da Dong’s group in Gold.",
+      "Liu Bei, Guan Yu and Zhang Fei call this world home. The names come straight from Three Kingdoms lore, but here they belong to present-day students."
+    ],
+    "atlasKicker": "Cast files",
+    "atlasTitle": "Where have I seen that face?",
+    "atlasLead": "Pick an actor to see their roles side by side. A face might look familiar, but the name and the dimension tell you whose story you’re in.",
+    "choose": "Choose an actor",
+    "actor": "Actor",
+    "card": "Character profile",
+    "source": "Photo source",
+    "sources": "Sources (linked pages may discuss later episodes)",
+    "series": [
+      "KO One",
+      "The X-Family",
+      "K.O.3an Guo"
+    ],
+    "ensemble": [
+      "The Ultimate Class at Ba Le High",
+      "The cast of The X-Family",
+      "The Five Tiger Generals of Eastern Han Academy"
+    ],
+    "top": "Back to top",
+    "progress": "Reading progress",
+    "footer": "A viewer’s field guide to K.O.3an Guo (2009)",
+    "sourceOpen": "View sources",
+    "guideNav": "Chapter navigation",
+    "ending": "Read how this prequel ends",
+    "wuxiongCaption": "Just right of centre, in a pink shirt and plaid skirt.",
+    "liubeiCaption": "Liu Bei is on the left, dressed in white, with his hands clasped."
+  }
+}

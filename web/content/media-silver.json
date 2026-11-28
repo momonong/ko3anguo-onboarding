@@ -1,0 +1,87 @@
+{
+  "silver-ensemble": {
+    "file": "media/silver-ensemble.webp",
+    "sourcePage": "https://www.netflix.com/tw/title/81072752",
+    "sourceImage": "https://occ-0-7507-325.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQjB7V5__uVNX6VfZTGxk61CR3FFZq9sOX2pf-KD3qNEWEGvfKdMd0JAlATHYfJFkrA_df2Qc3vu-xR0cLG1-dWQMT3lYTR2UQut.jpg?r=7b1",
+    "credit": "《終極三國》（2009）劇照，Netflix 節目頁宣傳圖；劇集由八大電視與可米國際影視製作。",
+    "identityEvidence": "Netflix 節目頁標示 2009 年，並列主演胡宇威、陳德修、博焱。白衣五虎將岩坡群像，左側前景為胡宇威飾演的關羽與青龍偃月刀。",
+    "status": "verified",
+    "width": 1280,
+    "height": 720
+  },
+  "silver-ce": {
+    "file": "media/silver-ce.webp",
+    "sourcePage": "https://www.youtube.com/watch?v=_lLW3eOVfMU",
+    "sourceImage": "https://i.ytimg.com/vi/_lLW3eOVfMU/maxresdefault.jpg",
+    "credit": "八大電視「終極系列」官方宣傳縮圖。",
+    "identityEvidence": "官方影片具名孫策及汪東城，與八大第 15 回及官方焰陽掌片段比對。取封面左側原無字攝影區 (0,0)–(420,533)，黑校服外套與白襯衫。",
+    "status": "verified",
+    "width": 420,
+    "height": 533,
+    "publicSourcePage": "https://www.gtv.com.tw/Program/P2009012001/per01.htm"
+  },
+  "silver-liubei": {
+    "file": "media/silver-liubei.webp",
+    "sourcePage": "https://www.ourchinastory.com/zh/amp/15837",
+    "sourceImage": "https://www.ourchinastory.com/images/content/entertainment/2025/10/%E7%B5%82%E6%A5%B5%E4%B8%89%E5%9C%8B%E5%8A%87%E7%85%A7%EF%BC%92_x1.jpg",
+    "credit": "《當代中國》刊載的《終極三國》首集結拜劇照；八大電視原劇。",
+    "identityEvidence": "八大圖庫 b001 與媒體原刊同一取景與姿態。第 1 回官方大綱確認此刻在落石和代扮以前。左側穿白衣、抱拳的陳德修是真劉備，中央是關羽，右側是張飛。媒體來源原圖完整保留，未裁切。",
+    "status": "verified",
+    "width": 806,
+    "height": 400,
+    "identitySources": [
+      "https://www.gtv.com.tw/Program/P2009012001/pic/b001.jpg",
+      "https://www.gtv.com.tw/Program/P2009012001/story01.htm",
+      "https://www.am730.com.hk/article/613508"
+    ]
+  },
+  "silver-standin": {
+    "file": "media/silver-standin.webp",
+    "sourcePage": "https://www.youtube.com/watch?v=LnAw1-sb0ls",
+    "sourceImage": "https://i.ytimg.com/vi/LnAw1-sb0ls/maxresdefault.jpg",
+    "credit": "《終極三國》（2009）劇照，GTV DRAMA 八大劇樂部官方短片封面。",
+    "identityEvidence": "八大正式標名為陳德修飾演的劉備使出神風斬嗚拉巴哈救大喬。這是以劉備身分行動且使用鐵時空異能的呼延覺羅・脩；八大舊站人物介紹也說明他代演劉備。",
+    "status": "verified",
+    "width": 800,
+    "height": 450,
+    "publicSourcePage": "https://www.gtv.com.tw/Program/P2009012001/per01.htm"
+  },
+  "silver-daqiao": {
+    "file": "media/silver-daqiao.webp",
+    "sourcePage": "https://www.youtube.com/watch?v=Yd4AKRKajJ4",
+    "sourceImage": "https://i.ytimg.com/vi/Yd4AKRKajJ4/maxresdefault.jpg",
+    "credit": "八大電視「終極系列」官方節目宣傳縮圖。",
+    "identityEvidence": "蔡函岑（蔡芷紜）飾演大喬。八大「終極系列」官方剪輯以大喬具名，取封面左側原為無字的攝影畫格 (0,0)–(550,720)。 原節目角色資料交叉核對。",
+    "status": "verified",
+    "width": 550,
+    "height": 720,
+    "publicSourcePage": "https://www.gtv.com.tw/Program/P2009012001/per01.htm",
+    "identitySources": [
+      "https://www.youtube.com/watch?v=SyCtJbxSmlI"
+    ]
+  },
+  "silver-xiaoqiao": {
+    "file": "media/silver-xiaoqiao.webp",
+    "sourcePage": "https://www.gtv.com.tw/Program/P2009012001/per01.htm",
+    "sourceImage": "https://www.gtv.com.tw/Program/P2009012001/Images/p10.jpg",
+    "credit": "八大電視 2009《終極三國》官網人物照。",
+    "identityEvidence": "八大原版人物頁中，小喬段落標明的原始肖像。民視同劇回顧與 2009 年八大出品宣傳書確認五熊（蔡頤榛）飾演小喬。原檔只有 150 像素，保留原尺寸。",
+    "status": "verified",
+    "width": 150,
+    "height": 150
+  },
+  "silver-shangxiang": {
+    "file": "media/silver-shangxiang.webp",
+    "sourcePage": "https://www.youtube.com/watch?v=oPPzTrMB0gQ",
+    "sourceImage": "https://i.ytimg.com/vi/oPPzTrMB0gQ/maxresdefault.jpg",
+    "credit": "八大電視「終極系列」官方節目宣傳縮圖。",
+    "identityEvidence": "曾沛慈飾演孫尚香。八大「終極系列」官方剪輯標明阿香，取封面右側原為無字的攝影畫格 (908,0)–(1280,537)。 原節目角色資料交叉核對。",
+    "status": "verified",
+    "width": 372,
+    "height": 537,
+    "publicSourcePage": "https://www.gtv.com.tw/Program/P2009012001/per01.htm",
+    "identitySources": [
+      "https://www.ftvnews.com.tw/news/detail/2021401W0214"
+    ]
+  }
+}

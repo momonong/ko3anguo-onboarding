@@ -1,0 +1,638 @@
+{
+  "zh-TW": [
+    {
+      "id": "worlds",
+      "title": "十二時空怎麼運作",
+      "short": "十二時空",
+      "lead": "同一張臉為什麼會出現在兩個地方？先從金、鐵、銀三個時空開始，就能看懂第一集的麻煩。",
+      "sections": [
+        {
+          "id": "map",
+          "title": "金、鐵、銀在哪裡",
+          "paragraphs": [
+            "試著把三部劇剪成一個開場。先聽芭樂高中的下課鐘，看汪大東走進走廊。把鐘聲換成吉他聲，鏡頭切到夏家。彈琴的少年跟大東有一模一樣的臉，媽媽叫他吃飯時，喊的卻是「夏天」。再切到東漢書院：關羽和張飛要趕的是上學的路。",
+            "這三個鏡頭各在一個時空。芭樂高中屬於金，夏家屬於鐵，東漢書院屬於銀。它們是十二個平行世界中的三個，各有自己的歷史，同時存在。所以去銀時空能遇到叫關羽的人，也能看到他戴著手腕通訊器；他從小就活在這樣的世界裡。"
+          ]
+        },
+        {
+          "id": "doubles",
+          "title": "同一張臉，各自的人生",
+          "paragraphs": [
+            "汪大東和夏天是分身。大東在芭樂高中替同學出頭，夏天回家還要想怎麼跟媽媽提學吉他的事。就連力量也會讓他們牽動彼此：《終極一家》裡，脩告訴夏天，如果他去見失去戰力的大東，會自然想靠近對方，把自己的異能傳給他。這也是為什麼長時間待在分身身邊，需要格外小心。"
+          ]
+        },
+        {
+          "id": "power",
+          "title": "過門看異能，各地叫法不同",
+          "paragraphs": [
+            "時空之門連接不同世界。首集討論一名傷者能不能過門時，提到八千點的門檻。因此，平時很強的人也可能因受傷暫時過不了。這是那段對話裡的條件。",
+            "三個世界對能力數值的叫法不同。金時空常說戰力指數，鐵時空說異能指數，銀時空說武力指數。首集眾人正是靠互相解釋，才知道對方口中的數字指的是什麼。"
+          ]
+        },
+        {
+          "id": "order",
+          "title": "作客與介入的界線",
+          "paragraphs": [
+            "跨時空走一趟是劇中可行的事，脩一行在首集就到銀時空遊玩。脩擔心的是，異地來客任意久留或改變當地原有的人事，會擾動時空秩序。第一集的事故讓他碰上兩難，連想辦法善後也得介入當地人的生活。",
+            "試想在校門口，有人把外來者認成自己的朋友，請他明天來幫忙。外來者答應了，當晚就回自己的世界。第二天，誰得為那句承諾負責？脩在意的就是這一點。時空之門能帶人回家，留在別人生活裡的後果卻帶不走。"
+          ]
+        },
+        {
+          "id": "siman",
+          "title": "手腕一抬，就能通話",
+          "paragraphs": [
+            "Siman 是銀時空的通訊器，戴在手腕上，可以通話，也能顯示立體影像。看到角色抬起手腕接通訊息，把它當成這個世界的手機就容易懂了。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "class",
+      "title": "《終極一班》的三個朋友",
+      "short": "終極一班",
+      "lead": "到銀時空玩的三位金時空旅伴，早在芭樂高中就認識。那時，他們一見面就想試試對方的實力。",
+      "sections": [
+        {
+          "id": "classroom",
+          "title": "芭樂高中與 KO 榜",
+          "paragraphs": [
+            "在芭樂高中，終極一班的學生很在意誰說話算數。班上的老大汪大東出名靠拳頭，也重義氣。在高中生流傳的 KO 榜上，他原本就排第三，轉來的王亞瑟同樣是第三，沉默的丁小雨排名第四。榜上兩個第三，正好解釋了大東和亞瑟初見時為什麼互不相讓。",
+            "班導田欣給全班出了一道比 KO 榜還難的題目。她相信這群被校方當成麻煩的學生也能考上大學，大東也願意挺她。從此他除了要替朋友出頭，還得學著坐在座位上，把一堂課上完。"
+          ]
+        },
+        {
+          "id": "friends",
+          "title": "從較勁到互相照應",
+          "paragraphs": [
+            "大東習慣先出頭，亞瑟愛引名言、嘴上不饒人，小雨話少卻看得清楚。一次大東和亞瑟被人圍住，本來準備逞強，卻同時發現使不上力，最後靠小雨解圍。這段友情也有不信任的時候。雷克斯是大東信任的老朋友，亞瑟揭穿他的算計，反而得面對同班同學的懷疑。",
+            "小雨平時最愛彈鋼琴。當別人只注意他的 KO 名次時，大東和亞瑟慢慢看見這個話少的人有多可靠。另一邊，敢當面頂撞人的亞瑟也開始在意願意靠近他的五熊，於是後面黑龍找上他時，他第一次得認真想誰會替自己付出代價。"
+          ]
+        },
+        {
+          "id": "black-dragon",
+          "title": "黑龍出現以後",
+          "paragraphs": [
+            "高中生的較勁最後牽涉到黑龍，威脅超出了班上誰最能打的範圍。",
+            "黑龍盯上亞瑟的石中劍，亞瑟為了保護五熊，一度準備獨自承擔後果。到了最後，大東、小雨與雷克斯站到他身邊，五熊用熊珠讓對峙停下。黑龍敗下陣來，幾個原本在意名次的少年也失去了力量。回頭看，那場對峙最讓人在意的是誰願意留下來陪朋友。"
+          ]
+        },
+        {
+          "id": "next-journey",
+          "title": "失去戰力之後",
+          "paragraphs": [
+            "《終極一家》由失去力量的處境接續。脩為了幫金時空的朋友尋找復原機會，把目光轉向其他時空。到《終極三國》第一集，三個朋友一起跟脩去旅行。開場的鬥嘴和玩笑接的是早已熟識的交情。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "title": "《終極一家》讓你認識脩",
+      "short": "終極一家",
+      "lead": "想知道銀時空的來客為什麼老是念著時空秩序，可以先看他在鐵時空負責什麼。",
+      "sections": [
+        {
+          "id": "xia-tian",
+          "title": "從想學吉他到守護鐵時空",
+          "paragraphs": [
+            "夏天原本只想好好彈吉他，在家卻得面對身體裡的鬼龍。鬼龍和夏天共用一個身體。分身則是分別生活在各自時空的對應人物。脩在夏天身上看出異能潛力，進而陪他訓練。《終極一家》的主線，是夏天在家人和同伴的幫助下，學會運用異能，朝終極鐵克人的目標前進。",
+            "夏天的媽媽夏雄平日開貨車、獨自照顧三個孩子。她擔心兒子玩搖滾會荒廢學業，夏天就背著她學吉他。在夏家，少年想做的事和家人希望他做的事先撞個正著，異能世界的危機才慢慢擠進這個家。"
+          ]
+        },
+        {
+          "id": "allies",
+          "title": "灸舞和蘭陵王",
+          "paragraphs": [
+            "灸舞是鐵時空白道異能界的盟主，用自己的異能撐起保護時空的防護磁場。蘭陵王原先統領葉赫那啦家的部隊，與夏天交手，之後走到可以彼此信任的一方。熟悉金時空的觀眾會認出兩張臉。演灸舞的炎亞綸也是丁小雨，演蘭陵王的辰亦儒也是王亞瑟。"
+          ]
+        },
+        {
+          "id": "guitar",
+          "title": "東城衛團長的吉他",
+          "paragraphs": [
+            "呼延覺羅·脩是鐵克禁衛軍首席戰鬥團東城衛的團長，也是彈吉他的樂手。他做事認真，習慣先判斷任務會牽動哪些人。夏天想彈琴，脩就用吉他教他運用能力。留意兩人練琴的場景，音樂在這個世界也是異能出現的方式。"
+          ]
+        },
+        {
+          "id": "end",
+          "title": "夏天願意站到最前面",
+          "paragraphs": [
+            "夏天最後成了終極鐵克人。火焰使者要消滅他認定的惡人，夏天堅持站在那些人前面。灸舞、蘭陵王和同伴趕來與他並肩，還是沒能靠力量取勝。使者看見他們願意為別人承擔風險，最後收回命令。",
+            "危機過後，夏天彈起吉他，打開時空之門。母親夏雄從時空夾縫回家，一家人終於又坐在同一張飯桌前。當初那把吉他還會引起一場爭吵，現在它把家人帶回彼此身邊。"
+          ]
+        },
+        {
+          "id": "choice",
+          "title": "把同伴也算進選擇裡",
+          "paragraphs": [
+            "把脩看成一個要同時顧到任務與同伴的人，就能理解他為什麼常先說不行，最後卻自己去承擔風險。幫金時空的朋友尋求恢復力量的機會，把他帶到夏天面前。到了銀時空，一次原本輕鬆的旅行又讓他得當場做選擇。 到了《終極三國》，三位金時空朋友已經有能力過門，首集開場就跟脩抵達銀時空。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "romance",
+      "title": "從桃園走進東漢書院",
+      "short": "三國演義",
+      "lead": "先認得《三國演義》裡的幾張臉。到了《終極三國》，你就能聽懂那些從古書搬進教室的玩笑。",
+      "sections": [
+        {
+          "id": "warlords",
+          "title": "漢室衰微，群雄並起",
+          "paragraphs": [
+            "《三國演義》從東漢末年開始。朝廷無力平息各地動亂，黃巾起事，地方勢力趁勢集結兵馬。曹操等人就在這個還沒有三國鼎立的年代崛起。小說借用歷史人物，也替他們安排了許多流傳至今的場面。"
+          ]
+        },
+        {
+          "id": "oath",
+          "title": "桃園裡的三兄弟",
+          "paragraphs": [
+            "小說第一回，劉備、關羽、張飛在張飛住處後方的桃園結為兄弟，約定同心協力、扶助百姓。劉備排行老大，關羽第二，張飛最小。光看三人相識的場面就能分出個性。劉備看了募兵榜文，為時局嘆氣，張飛當面催他付諸行動，關羽則說自己正要去投軍。小說往後也常寫關羽看重承諾、張飛直率而急躁，以及劉備把志向相投的人聚在一起。"
+          ]
+        },
+        {
+          "id": "cao",
+          "title": "一提曹操，他就來了",
+          "paragraphs": [
+            "曹操在小說第一回已經登場，後來成為漢末北方舉足輕重的諸侯。中文俗語「說曹操，曹操到」拿他的名字打趣，意思是剛提到誰，那人就出現。劇中校長正好提起曹操，這位東漢書院的學生會長隨即現身，俗語就成了校園笑點。"
+          ]
+        },
+        {
+          "id": "lubu",
+          "title": "呂布與貂蟬的連環計",
+          "paragraphs": [
+            "小說第八回，司徒王允想離間掌權的董卓與麾下猛將呂布。他讓貂蟬周旋在兩人之間，既向呂布許婚，又把貂蟬送到董卓身邊。貂蟬答應參與這場連環計。先記得呂布善戰、貂蟬身處權力角力，到了劇裡就能看出角色被移到校園之後，編劇如何重新安排他們的相遇。"
+          ]
+        },
+        {
+          "id": "adaptation",
+          "title": "古人的名字，學生的日常",
+          "paragraphs": [
+            "認臉時也可以先記兩位擅長謀略的人。諸葛亮是劉備延請的軍師，周瑜是江東孫家的將領。小說寫到赤壁之前，兩人有共同的對手曹操，彼此又在試探對方的心思。",
+            "2009 年版把三國人物放入銀時空的校園。劉、關、張要讀的是東漢書院，權勢換成校長與學生會的職位，課堂甚至拿九九乘法表當成難題。熟悉的人名是辨認典故的線索，角色在校園會怎麼做，得跟著劇看。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "title": "一枚硬幣之後，誰是劉備？",
+      "short": "銀時空首集",
+      "lead": "2009 年《終極三國》的第一集，從兩群人的行程交會開始。一邊要去上學，一邊只是來玩。",
+      "sections": [
+        {
+          "id": "visit",
+          "title": "四個人去旅行",
+          "paragraphs": [
+            "鐵時空的脩帶著汪大東、王亞瑟和丁小雨到銀時空遊玩。此時，銀時空的劉備正和關羽、張飛結拜，三人準備一起到東漢書院就讀。剛來的旅客還不知道，自己會撞上這段結拜。"
+          ]
+        },
+        {
+          "id": "coin",
+          "title": "掉下去的是硬幣，滾下來的是巨石",
+          "paragraphs": [
+            "大東失手掉了一枚硬幣，引起連鎖反應，最後一塊巨石滾落，讓真劉備受了重傷。旅客這才注意到，傷者的臉和脩一模一樣。這場意外讓他們得同時想辦法救人，以及處理自己在銀時空留下的影響。"
+          ]
+        },
+        {
+          "id": "stand-in",
+          "title": "脩為什麼留下來",
+          "paragraphs": [
+            "一行人商量把真劉備帶走治傷。為了維持銀時空原有的秩序，脩勉強答應暫時頂替他。張飛知道這次換人，關羽仍把同行的脩當成結拜的大哥。於是同一張臉，有人叫他脩，有人叫他劉備。"
+          ]
+        },
+        {
+          "id": "cast",
+          "title": "查圖鑑，先看角色名與時空",
+          "paragraphs": [
+            "圖鑑把演員和他們在各部劇中的角色並列。看到熟悉的臉，先看他在這一部叫什麼、來自哪裡。陳德修同時演真劉備和脩，脩假扮劉備時仍是那位鐵時空來客。汪東城演的鬼龍與夏天共用身體，圖鑑也把這層關係標出來。"
+          ]
+        }
+      ]
+    }
+  ],
+  "vi": [
+    {
+      "id": "worlds",
+      "title": "Mười hai thời không vận hành ra sao?",
+      "short": "Mười hai thời không",
+      "lead": "Vì sao có hai người giống hệt nhau? Chỉ cần làm quen với Kim, Thiết và Ngân thời không là bạn đã có thể theo kịp rắc rối của tập đầu.",
+      "sections": [
+        {
+          "id": "map",
+          "title": "Kim, Thiết và Ngân ở đâu?",
+          "paragraphs": [
+            "Thử hình dung ba bộ phim nối nhau trong một đoạn mở màn. Chuông trường Ba Lạc reo, Uông Đại Đông bước ra hành lang. Tiếng chuông nhường chỗ cho tiếng ghi-ta trong căn nhà họ Hạ. Cậu bé đang chơi đàn giống Đại Đông như đúc, nhưng khi gọi con xuống ăn cơm, mẹ cậu lại gọi “Hạ Thiên”. Cắt sang Học viện Đông Hán. Quan Vũ và Trương Phi cũng đang vội, vì sắp đến giờ học.",
+            "Mỗi cảnh diễn ra ở một thời không. Trường Ba Lạc thuộc Kim, nhà họ Hạ thuộc Thiết, còn Học viện Đông Hán thuộc Ngân. Đó là ba trong mười hai thế giới tồn tại song song, mỗi nơi có một lịch sử riêng. Bởi vậy, ở Ngân thời không, bạn có thể bắt gặp một người tên Quan Vũ đang đeo máy liên lạc trên cổ tay. Đối với cậu ấy, đó là chuyện thường ngày."
+          ]
+        },
+        {
+          "id": "doubles",
+          "title": "Cùng gương mặt, khác cuộc đời",
+          "paragraphs": [
+            "Đại Đông và Hạ Thiên là phân thân của nhau. Ở trường Ba Lạc, Đại Đông đứng ra bênh bạn; còn Hạ Thiên về nhà chỉ lo mở lời thế nào để mẹ cho học đàn. Sức mạnh của hai người cũng có thể tác động lẫn nhau. Trong Chung Cực Nhất Gia, Tu giải thích rằng nếu gặp Đại Đông khi cậu ấy đã mất sức mạnh, Hạ Thiên sẽ tự nhiên muốn đến gần và truyền dị năng cho bạn. Ở cạnh phân thân lâu ngày vì thế là chuyện phải cân nhắc."
+          ]
+        },
+        {
+          "id": "power",
+          "title": "Qua cửa cần đủ sức, mỗi nơi gọi một kiểu",
+          "paragraphs": [
+            "Cửa thời không nối các thế giới với nhau. Khi bàn cách đưa một người đang bị thương qua cửa trong tập đầu, các nhân vật nhắc đến ngưỡng tám nghìn điểm. Người vốn rất mạnh cũng có thể tạm thời không qua được vì bị thương. Đó là điều kiện được nêu trong tình huống ấy.",
+            "Ba thế giới gọi chỉ số sức mạnh theo cách riêng. Kim thời không thường nói chỉ số chiến lực, Thiết thời không nói chỉ số dị năng, còn Ngân thời không nói chỉ số võ lực. Ngay tập đầu, các nhân vật phải giải thích cho nhau mới hiểu những con số của bên kia nói lên điều gì."
+          ]
+        },
+        {
+          "id": "order",
+          "title": "Từ ghé chơi đến can thiệp",
+          "paragraphs": [
+            "Các nhân vật có thể ghé sang thời không khác. Trong tập đầu, nhóm của Tu sang Ngân thời không chơi. Điều Tu lo là khách ở lại quá lâu hoặc tự ý thay đổi cuộc sống của người bản địa có thể làm xáo trộn trật tự thời không. Tai nạn tập đầu đẩy anh vào thế khó xử. Muốn thu xếp hậu quả, anh lại phải can dự vào chuyện của người ở đó.",
+            "Hãy hình dung chuyện xảy ra ngay trước cổng trường. Một học sinh tưởng vị khách là bạn mình nên nhờ ngày mai đến giúp. Vị khách nhận lời rồi tối đó trở về thế giới của mình. Hôm sau, ai sẽ phải giữ lời hứa ấy? Đó là điều Tu lo. Cánh cửa có thể đưa anh về nhà, nhưng lời hứa anh để lại vẫn còn đó."
+          ]
+        },
+        {
+          "id": "siman",
+          "title": "Nhấc cổ tay lên để gọi",
+          "paragraphs": [
+            "Siman là thiết bị liên lạc đeo tay ở Ngân thời không. Nó dùng để gọi và có thể hiện hình ảnh ba chiều. Thấy ai đó nhấc cổ tay lên nghe máy, bạn cứ hình dung đó là điện thoại của thế giới này."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "class",
+      "title": "Ba người bạn trong Chung Cực Nhất Ban",
+      "short": "Chung Cực Nhất Ban",
+      "lead": "Ba vị khách từ Kim thời không đã quen nhau ở trường trung học Ba Lạc. Hồi mới gặp, họ chỉ muốn xem đối phương mạnh đến đâu.",
+      "sections": [
+        {
+          "id": "classroom",
+          "title": "Trường Ba Lạc và bảng xếp hạng KO",
+          "paragraphs": [
+            "Trong lớp Chung Cực Nhất Ban của trường Ba Lạc, chuyện ai có tiếng nói rất quan trọng. Uông Đại Đông đứng đầu lớp nhờ đánh giỏi và được nể vì sống có nghĩa khí. Cậu đứng hạng ba trên bảng KO mà giới học sinh truyền tai nhau. Vương Á Sắt mới chuyển đến cũng hạng ba, còn Đinh Tiểu Vũ ít nói đứng hạng tư. Hai người cùng hạng ba gặp nhau, chẳng ai chịu nhường ai.",
+            "Cô chủ nhiệm Điền Hân giao cho cả lớp một thử thách còn khó hơn leo bảng KO. Cô tin những học sinh bị nhà trường xem là rắc rối vẫn có thể thi đỗ đại học. Đại Đông chịu đứng về phía cô. Giờ cậu vừa lo cho bạn bè, vừa phải tập ngồi yên cho hết một tiết học."
+          ]
+        },
+        {
+          "id": "friends",
+          "title": "Từ so tài đến đỡ đần nhau",
+          "paragraphs": [
+            "Đại Đông hay đứng ra trước. Á Sắt thích trích danh ngôn, đối đáp chẳng chịu thua. Tiểu Vũ ít lời nhưng để ý kỹ. Có lần Đại Đông và Á Sắt bị vây, đang định ra tay thì cả hai bỗng mất sức, phải nhờ Tiểu Vũ giải vây. Tình bạn ấy cũng có lúc chao đảo. Lôi Khắc Tư là bạn cũ của Đại Đông. Khi Á Sắt vạch ra mưu tính của cậu ta, chính Á Sắt lại bị các bạn trong lớp nghi ngờ.",
+            "Lúc rảnh, Tiểu Vũ thích chơi dương cầm. Người ngoài chú ý đến thứ hạng KO, còn Đại Đông và Á Sắt dần hiểu người bạn ít nói này đáng tin đến đâu. Á Sắt vốn chẳng ngại đối đáp, vậy mà cũng dần để tâm đến Ngũ Hùng, cô bạn chủ động đến gần cậu. Khi Hắc Long tìm đến, Á Sắt phải nghĩ xem ai sẽ chịu hậu quả cùng mình."
+          ]
+        },
+        {
+          "id": "black-dragon",
+          "title": "Khi Hắc Long xuất hiện",
+          "paragraphs": [
+            "Cuộc so tài giữa học sinh cuối cùng lôi cả nhóm vào xung đột với Hắc Long. Chuyện đã vượt xa việc ai mạnh nhất lớp.",
+            "Hắc Long nhắm đến thanh kiếm trong đá của Á Sắt. Muốn bảo vệ Ngũ Hùng, Á Sắt từng định một mình gánh hậu quả. Đến phút cuối, Đại Đông, Tiểu Vũ và Lôi Khắc Tư đứng về phía cậu, còn Ngũ Hùng dùng viên hùng châu để chấm dứt cuộc đối đầu. Hắc Long thất bại. Mấy cậu học trò từng tranh nhau thứ hạng cũng mất sức mạnh. Nhìn lại, điều đọng lại là ai đã chọn ở bên bạn mình."
+          ]
+        },
+        {
+          "id": "next-journey",
+          "title": "Sau khi mất chiến lực",
+          "paragraphs": [
+            "Chung Cực Nhất Gia nối tiếp từ việc họ mất sức mạnh. Tu tìm sang thời không khác với hy vọng giúp các bạn ở Kim thời không khôi phục năng lực. Đến tập đầu Chung Cực Tam Quốc, ba người bạn cùng Tu đi chơi. Họ vẫn trêu nhau như những người đã quá quen nhau."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "title": "Làm quen với Tu qua Chung Cực Nhất Gia",
+      "short": "Chung Cực Nhất Gia",
+      "lead": "Muốn hiểu vì sao vị khách ở Ngân thời không cứ nhắc đến trật tự thời không, hãy xem anh từng gánh việc gì ở Thiết thời không.",
+      "sections": [
+        {
+          "id": "xia-tian",
+          "title": "Từ học ghi-ta đến bảo vệ Thiết thời không",
+          "paragraphs": [
+            "Ban đầu Hạ Thiên chỉ muốn chơi ghi-ta cho giỏi. Về đến nhà, cậu còn phải đối mặt với Quỷ Long đang ở trong mình. Quỷ Long và Hạ Thiên dùng chung một cơ thể. Phân thân là hai người tương ứng sống ở hai thời không riêng. Tu nhận ra tiềm năng dị năng của Hạ Thiên và giúp cậu luyện tập. Chung Cực Nhất Gia theo chân Hạ Thiên học cách dùng năng lực để tiến gần hơn tới mục tiêu trở thành Chung Cực Thiết Khắc Nhân. Gia đình và bạn bè đồng hành với cậu.",
+            "Mẹ cậu, Hạ Hùng, lái xe tải và một mình nuôi ba con. Bà sợ con mê nhạc rock rồi bỏ bê chuyện học, thế là Hạ Thiên lén đi học ghi-ta. Trong nhà họ Hạ, ước muốn của cậu và kỳ vọng của mẹ va vào nhau từ trước khi hiểm họa của giới dị năng ập đến."
+          ]
+        },
+        {
+          "id": "allies",
+          "title": "Minh chủ Cứu Vũ và Lan Lăng Vương",
+          "paragraphs": [
+            "Cứu Vũ là minh chủ của giới dị năng chính phái ở Thiết thời không. Anh dùng sức mình để duy trì trường phòng hộ cho cả thời không. Lan Lăng Vương từng chỉ huy đội quân của nhà Diệp Hách Na Lạp. Anh từng đối đầu với Hạ Thiên, rồi hai người dần tin tưởng nhau. Hai gương mặt này có thể đã quen với bạn. Viêm Á Luân đóng cả Cứu Vũ lẫn Đinh Tiểu Vũ, còn Thần Diệc Nho đóng Lan Lăng Vương và Vương Á Sắt."
+          ]
+        },
+        {
+          "id": "guitar",
+          "title": "Cây ghi-ta của đội trưởng Đông Thành Vệ",
+          "paragraphs": [
+            "Hô Diên Giác La Tu là đội trưởng Đông Thành Vệ, đội chiến đấu hàng đầu của Cấm vệ quân Thiết Khắc. Anh cũng là người chơi ghi-ta. Tu làm việc nghiêm túc và thường nghĩ trước xem nhiệm vụ sẽ ảnh hưởng đến ai. Hạ Thiên muốn học đàn, và Tu dùng chính cây đàn để dạy cậu vận dụng năng lực. Trong những buổi tập ấy, âm nhạc cũng là cách dị năng hiện ra."
+          ]
+        },
+        {
+          "id": "end",
+          "title": "Hạ Thiên bước lên phía trước",
+          "paragraphs": [
+            "Cuối cùng, Hạ Thiên trở thành Chung Cực Thiết Khắc Nhân. Hỏa Diễm Sứ Giả định tiêu diệt những người ông cho là kẻ ác. Hạ Thiên nhất quyết đứng ra che chở cho họ. Cứu Vũ, Lan Lăng Vương và các bạn đến sát cánh với cậu, nhưng sức mạnh của họ vẫn không đủ để thắng. Thấy mọi người sẵn sàng gánh nguy hiểm vì người khác, sứ giả rút lại mệnh lệnh.",
+            "Qua cơn nguy, Hạ Thiên chơi ghi-ta để mở Cửa thời không. Mẹ cậu, Hạ Hùng, trở về từ khe giữa các thời không. Cả nhà cuối cùng lại ngồi chung một mâm cơm. Cây đàn từng làm mẹ con cãi nhau giờ đưa họ về bên nhau."
+          ]
+        },
+        {
+          "id": "choice",
+          "title": "Khi lựa chọn còn liên quan đến bạn bè",
+          "paragraphs": [
+            "Có thể hiểu Tu là người luôn tính đến cả nhiệm vụ lẫn đồng đội. Anh thường là người đầu tiên lên tiếng can, rồi cũng chính anh đứng ra gánh rủi ro. Việc tìm cách khôi phục năng lực cho bạn bè ở Kim thời không đã đưa anh đến gặp Hạ Thiên. Sang Ngân thời không, một chuyến đi chơi lại buộc anh phải quyết định ngay tại chỗ. Đến Chung Cực Tam Quốc, ba người bạn ở Kim thời không đã đủ sức qua cửa. Ngay tập đầu, họ cùng Tu đến Ngân thời không."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "romance",
+      "title": "Từ vườn đào đến Học viện Đông Hán",
+      "short": "Tam Quốc Diễn Nghĩa",
+      "lead": "Làm quen với vài gương mặt trong Tam Quốc Diễn Nghĩa, bạn sẽ hiểu vì sao những chuyện trong sách cũ lại thành trò đùa trong lớp học của Chung Cực Tam Quốc.",
+      "sections": [
+        {
+          "id": "warlords",
+          "title": "Nhà Hán suy yếu, quần hùng nổi lên",
+          "paragraphs": [
+            "Tam Quốc Diễn Nghĩa mở đầu vào cuối thời Đông Hán. Triều đình suy yếu, khởi nghĩa Khăn Vàng bùng lên, các thế lực địa phương tập hợp binh mã. Tào Tháo và nhiều nhân vật khác nổi lên khi thế chân vạc Tam Quốc còn chưa hình thành. Tiểu thuyết mượn nhân vật lịch sử để dựng nên những cảnh được kể lại đến tận ngày nay."
+          ]
+        },
+        {
+          "id": "oath",
+          "title": "Ba anh em ở vườn đào",
+          "paragraphs": [
+            "Ngay hồi đầu, Lưu Bị, Quan Vũ và Trương Phi kết nghĩa anh em ở vườn đào sau nhà Trương Phi. Họ nguyện đồng lòng giúp dân qua cơn loạn. Lưu Bị là anh cả, Quan Vũ là anh hai, Trương Phi là em út. Tính mỗi người đã lộ ra từ buổi gặp đầu. Lưu Bị đọc cáo thị tuyển quân rồi thở dài vì thời cuộc. Trương Phi giục ông hành động, còn Quan Vũ cho biết mình đang định tòng quân. Càng đọc, ta càng thấy Quan Vũ trọng lời hứa, Trương Phi thẳng tính và nóng nảy, còn Lưu Bị có tài quy tụ người cùng chí hướng."
+          ]
+        },
+        {
+          "id": "cao",
+          "title": "Vừa nhắc Tào Tháo, Tào Tháo đã đến",
+          "paragraphs": [
+            "Tào Tháo xuất hiện ngay từ hồi đầu và về sau trở thành một chư hầu có thế lực lớn ở miền Bắc. Câu nói đùa ‘Vừa nhắc Tào Tháo, Tào Tháo đã đến’ dùng khi ai đó xuất hiện đúng lúc ta vừa nhắc tên. Trong phim, hiệu trưởng vừa gọi tên Tào Tháo thì vị chủ tịch hội học sinh Học viện Đông Hán có mặt. Câu nói quen thuộc bỗng thành một màn chọc cười ở trường."
+          ]
+        },
+        {
+          "id": "lubu",
+          "title": "Lữ Bố, Điêu Thuyền và kế liên hoàn",
+          "paragraphs": [
+            "Ở hồi tám, quan tư đồ Vương Doãn muốn chia rẽ Đổng Trác đang nắm quyền và mãnh tướng dưới trướng là Lữ Bố. Ông hứa gả Điêu Thuyền cho Lữ Bố, rồi lại đưa nàng đến chỗ Đổng Trác. Điêu Thuyền nhận lời tham gia kế liên hoàn ấy. Hãy nhớ Lữ Bố giỏi võ và Điêu Thuyền đứng giữa cuộc tranh quyền. Khi gặp họ ở trường, bạn sẽ nhận ra biên kịch đã sắp xếp lại cuộc gặp của họ ra sao."
+          ]
+        },
+        {
+          "id": "adaptation",
+          "title": "Tên người xưa, chuyện học trò",
+          "paragraphs": [
+            "Còn hai người nổi tiếng về tài mưu lược cũng đáng nhớ. Gia Cát Lượng là quân sư được Lưu Bị mời về giúp sức. Chu Du là tướng của nhà họ Tôn ở Giang Đông. Trước trận Xích Bích trong tiểu thuyết, cả hai cùng đối phó với Tào Tháo, đồng thời vẫn dò xem người kia đang tính gì.",
+            "Bản phim năm 2009 đưa các nhân vật Tam Quốc vào trường học ở Ngân thời không. Lưu Bị, Quan Vũ và Trương Phi muốn vào Học viện Đông Hán. Quyền lực đi kèm chức hiệu trưởng hay chủ tịch hội học sinh. Đến bảng cửu chương cũng thành bài khó trong lớp. Những cái tên quen giúp bạn nhận ra điển tích. Còn nhân vật sẽ làm gì ở trường thì cứ xem phim để biết."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "title": "Sau cú rơi của đồng xu, ai là Lưu Bị?",
+      "short": "Tập đầu Ngân thời không",
+      "lead": "Tập đầu Chung Cực Tam Quốc bản năm 2009 bắt đầu khi hai nhóm tình cờ gặp nhau. Một bên chuẩn bị đi học, một bên chỉ sang chơi.",
+      "sections": [
+        {
+          "id": "visit",
+          "title": "Chuyến đi chơi của bốn người",
+          "paragraphs": [
+            "Tu từ Thiết thời không dẫn Uông Đại Đông, Vương Á Sắt và Đinh Tiểu Vũ sang Ngân thời không chơi. Cùng lúc đó, Lưu Bị đang kết nghĩa với Quan Vũ và Trương Phi. Ba người định vào Học viện Đông Hán cùng nhau. Nhóm khách vừa đến chưa biết mình sắp làm gián đoạn buổi kết nghĩa."
+          ]
+        },
+        {
+          "id": "coin",
+          "title": "Một đồng xu rơi, một tảng đá lăn xuống",
+          "paragraphs": [
+            "Đại Đông lỡ tay đánh rơi một đồng xu. Nó kéo theo một loạt va chạm đến khi một tảng đá lớn lăn xuống, khiến Lưu Bị thật bị thương nặng. Lúc ấy cả nhóm mới để ý người bị thương giống hệt Tu. Giờ họ vừa phải lo cứu người, vừa phải thu xếp hậu quả do mình gây ra ở Ngân thời không."
+          ]
+        },
+        {
+          "id": "stand-in",
+          "title": "Vì sao Tu phải ở lại?",
+          "paragraphs": [
+            "Cả nhóm bàn cách đưa Lưu Bị thật đi chữa thương. Để giữ trật tự ở Ngân thời không, Tu đành đồng ý tạm thế chỗ anh. Trương Phi biết chuyện đổi vai, còn Quan Vũ vẫn tưởng người đi cùng mình là anh cả kết nghĩa. Cũng gương mặt ấy, người gọi là Tu, người gọi là Lưu Bị."
+          ]
+        },
+        {
+          "id": "cast",
+          "title": "Tra bảng vai diễn theo tên và thời không",
+          "paragraphs": [
+            "Bảng vai diễn đặt mỗi diễn viên cạnh những vai họ đóng trong từng bộ. Nếu thấy một gương mặt quen, hãy xem nhân vật ấy tên gì trong bộ này và đến từ đâu. Trần Đức Tu đóng cả Lưu Bị thật lẫn Tu. Khi Tu giả làm Lưu Bị, anh vẫn là vị khách đến từ Thiết thời không. Bảng cũng ghi rõ Quỷ Long, một vai khác của Uông Đông Thành, dùng chung cơ thể với Hạ Thiên."
+          ]
+        }
+      ]
+    }
+  ],
+  "en": [
+    {
+      "id": "worlds",
+      "title": "How the Twelve Dimensions work",
+      "short": "Twelve Dimensions",
+      "lead": "How can two people have exactly the same face? Gold, Iron, and Silver are enough to make sense of the trouble in the first episode.",
+      "sections": [
+        {
+          "id": "map",
+          "title": "Where to find Gold, Iron, and Silver",
+          "paragraphs": [
+            "Imagine cutting the three shows into one opening scene. The bell rings at Ba Le High and Wang Da Dong steps into the hall. Let the bell give way to a guitar in the Xia home. The boy playing it has Da Dong’s face, but when his mother calls him to dinner, she calls him Xia Tian. Cut to Eastern Han Academy. Guan Yu and Zhang Fei have somewhere to be, too. They’re on their way to school.",
+            "Each scene belongs to a different dimension. Ba Le High is in Gold, the Xia home is in Iron, and Eastern Han Academy is in Silver. They are three of twelve worlds that exist side by side, each with its own history. That is how you can meet someone named Guan Yu in Silver and see a communicator on his wrist. He grew up in a world where that’s perfectly ordinary."
+          ]
+        },
+        {
+          "id": "doubles",
+          "title": "The same face, separate lives",
+          "paragraphs": [
+            "Da Dong and Xia Tian are counterparts. Da Dong sticks up for his classmates at Ba Le High. Back home, Xia Tian is trying to find a way to ask his mother about guitar lessons. Even their powers can draw them together. In The X-Family, Xiu tells Xia Tian what would happen if he met Da Dong after Da Dong lost his powers: he would feel drawn to him and want to pass on his own energy. Staying close to a counterpart calls for care."
+          ]
+        },
+        {
+          "id": "power",
+          "title": "Getting through the door takes power",
+          "paragraphs": [
+            "The Door of Dimensions connects worlds. In the first episode, the group mentions an eight-thousand-point threshold while deciding whether an injured person can go through. Someone normally strong enough may temporarily be unable to cross after an injury. That is the condition discussed in that scene.",
+            "The worlds use different names for their measures of power. Gold usually talks about combat power, Iron about supernatural ability, and Silver about martial power. In the first episode, the characters have to explain their terms before they understand what the other group’s numbers refer to."
+          ]
+        },
+        {
+          "id": "order",
+          "title": "A visit can turn into interference",
+          "paragraphs": [
+            "Characters can make short visits to other dimensions. Xiu’s group goes sightseeing in Silver in the first episode. Xiu worries that an outsider who stays too long or meddles with local lives can upset the order of the dimension. The accident in the first episode puts him in a bind. Fixing what happened means getting involved in local affairs.",
+            "Picture someone at the school gate mistaking a visitor for a friend and asking for help tomorrow. The visitor says yes, then goes home to his own world that night. The next day, whose promise is it to keep? That is what worries Xiu. A door can take him home. It can’t take back a promise he made in someone else’s name."
+          ]
+        },
+        {
+          "id": "siman",
+          "title": "A call from your wrist",
+          "paragraphs": [
+            "A Siman is a wrist-worn communicator used in the Silver Dimension. It can make calls and display three-dimensional images. When a character raises a wrist to answer an incoming call, think of it as this world’s phone."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "class",
+      "title": "Three friends from KO One",
+      "short": "KO One",
+      "lead": "The three visitors from Gold already knew one another at Ba Le High. The first time they met, each wanted to find out how strong the others were.",
+      "sections": [
+        {
+          "id": "classroom",
+          "title": "Ba Le High and the KO rankings",
+          "paragraphs": [
+            "In Ba Le High’s KO One class, it matters who gets to call the shots. Wang Da Dong leads the class and earns respect for his fighting ability and loyalty. He ranks third on the KO list that circulates among high schoolers. Transfer student Wang Ya Se is tied with him, and the quiet Ding Xiao Yu ranks fourth. With two students at number three, it is easy to see why Da Dong and Ya Se clash on sight.",
+            "Their homeroom teacher, Tian Xin, gives them a challenge harder than climbing the KO list. She believes the students the school treats as troublemakers can get into college. Da Dong backs her up. On top of standing up for his friends, he now has to learn to sit through a whole lesson."
+          ]
+        },
+        {
+          "id": "friends",
+          "title": "From squaring off to backing each other up",
+          "paragraphs": [
+            "Da Dong takes the lead. Ya Se quotes famous lines and always has a comeback. Xiao Yu says little and pays attention. When Da Dong and Ya Se are surrounded one day, they both find themselves too weak to act. Xiao Yu gets them out of it. Their friendship also has its strains. Lei Ke Si is an old friend of Da Dong’s. When Ya Se exposes his schemes, the class ends up doubting Ya Se.",
+            "Xiao Yu likes to play the piano in his spare time. Other people notice his KO rank, while Da Dong and Ya Se come to see how much they can count on their quiet friend. Ya Se never shies away from an argument, but he comes to care about Wu Xiong, the girl who keeps trying to get close to him. When Black Dragon comes after him, Ya Se has to think about who else will pay for his choices."
+          ]
+        },
+        {
+          "id": "black-dragon",
+          "title": "What changes when Black Dragon appears",
+          "paragraphs": [
+            "The high-school rivalry eventually brings the group into conflict with Black Dragon, with much more at stake than who is the toughest person in class.",
+            "Black Dragon sets his sights on Ya Se’s Sword in the Stone. To protect Wu Xiong, Ya Se considers facing the consequences alone. In the end, Da Dong, Xiao Yu, and Lei Ke Si stand with him, and Wu Xiong ends the confrontation with her Bear Pearl. Black Dragon is defeated. The boys who once cared about their rankings lose their powers too. What stays with you is who chose to stand beside a friend."
+          ]
+        },
+        {
+          "id": "next-journey",
+          "title": "Life after the KO rankings",
+          "paragraphs": [
+            "The loss of their powers sets up The X-Family. Xiu looks to other dimensions for a way to help his friends in Gold recover. By the first episode of K.O.3an Guo, the three are traveling with him. They tease each other like people who have known one another for years."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "title": "Get to know Xiu in The X-Family",
+      "short": "The X-Family",
+      "lead": "To see why the visitor to Silver keeps bringing up the order of the dimensions, look at what he was responsible for in Iron.",
+      "sections": [
+        {
+          "id": "xia-tian",
+          "title": "From learning guitar to protecting Iron",
+          "paragraphs": [
+            "At first, Xia Tian just wants to play guitar well. At home, he also has to contend with Gui Long. Gui Long shares Xia Tian’s body. Counterparts live separate lives in their own dimensions. Xiu recognizes Xia Tian’s potential and helps train him. The X-Family follows Xia Tian as he learns to use his abilities and work toward becoming the Ultimate Iron Man with the help of his family and friends.",
+            "His mother, Xia Xiong, drives a truck and raises three kids on her own. She worries that rock music will distract her son from school, so Xia Tian takes guitar lessons in secret. The teenager’s ambitions clash with his mother’s hopes before the dangers of the supernatural world reach their household."
+          ]
+        },
+        {
+          "id": "allies",
+          "title": "Jiu Wu and Lan Ling Wang",
+          "paragraphs": [
+            "Jiu Wu leads the benevolent supernatural community in Iron and uses his own power to sustain the dimension’s protective field. Lan Ling Wang once commanded troops for the Ye He Na La family. He clashes with Xia Tian before they learn to trust each other. Viewers of KO One may recognize both faces. Aaron Yan plays Jiu Wu and Ding Xiao Yu, and Calvin Chen plays Lan Ling Wang and Wang Ya Se."
+          ]
+        },
+        {
+          "id": "guitar",
+          "title": "The Dong Cheng Wei captain’s guitar",
+          "paragraphs": [
+            "Hu Yan Jue Luo Xiu leads Dong Cheng Wei, the Iron Guard’s elite combat unit. He is also a guitarist. He takes his work seriously and thinks ahead about who a mission might affect. Xia Tian wants to learn guitar, and Xiu uses it to help him use his abilities. In their practice scenes, music is one way supernatural powers take shape."
+          ]
+        },
+        {
+          "id": "end",
+          "title": "Xia Tian steps forward",
+          "paragraphs": [
+            "Xia Tian finally becomes the Ultimate Iron Man. The Flame Messenger means to destroy the people he deems evil. Xia Tian insists on standing between them and the Messenger. Jiu Wu, Lan Ling Wang, and their friends rush to his side, and even together they are outmatched. Seeing them take that risk for others, the Messenger withdraws the order.",
+            "Once the danger passes, Xia Tian plays his guitar to open the Door of Dimensions. His mother, Xia Xiong, returns from the space between worlds, and the family finally sits down to eat together again. The guitar that once started an argument now brings the family back together."
+          ]
+        },
+        {
+          "id": "choice",
+          "title": "Keeping his friends in mind",
+          "paragraphs": [
+            "One way to read Xiu is as someone who has to look out for his friends while carrying out a mission. He often raises the first objection and ends up taking the risk himself. Looking for a way to restore his friends’ powers in Gold brings him to Xia Tian. In Silver, a casual outing pushes him into another decision on the spot. By K.O.3an Guo, the three friends from Gold are able to cross. In the opening episode, they arrive in Silver with Xiu."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "romance",
+      "title": "From the Peach Garden to Dong Han Academy",
+      "short": "Three Kingdoms",
+      "lead": "Meet a few people from Romance of the Three Kingdoms before watching K.O.3an Guo. Once you recognize them, you can catch the jokes that travel from the novel into the classroom.",
+      "sections": [
+        {
+          "id": "warlords",
+          "title": "The Han weakens as warlords rise",
+          "paragraphs": [
+            "Romance of the Three Kingdoms opens in the final years of the Eastern Han. The court struggles to contain unrest, the Yellow Turban Rebellion breaks out, and regional powers gather troops. Cao Cao and other leaders rise before the Three Kingdoms take shape. The novel borrows historical figures and gives them scenes people are still retelling today."
+          ]
+        },
+        {
+          "id": "oath",
+          "title": "Three brothers in the Peach Garden",
+          "paragraphs": [
+            "In the first chapter, Liu Bei, Guan Yu, and Zhang Fei swear brotherhood in a peach garden behind Zhang Fei’s home. They promise to stand together and help people through the upheaval. Liu Bei becomes the eldest brother, Guan Yu the second, and Zhang Fei the youngest. Their personalities show up at the first meeting. Liu Bei sighs over the state of the country as he reads a recruitment notice. Zhang Fei urges him to act, while Guan Yu is already on his way to enlist. Later chapters keep returning to Guan Yu’s regard for a promise, Zhang Fei’s blunt temper, and Liu Bei’s knack for bringing people together."
+          ]
+        },
+        {
+          "id": "cao",
+          "title": "Speak of Cao Cao",
+          "paragraphs": [
+            "Cao Cao appears in the first chapter and goes on to become a major warlord in the north. The Chinese saying ‘Speak of Cao Cao and Cao Cao appears’ is a joke for when someone turns up just after you mention them. In the show, the principal brings up Cao Cao, and the student council president of Dong Han Academy walks in on cue. The saying becomes a school joke."
+          ]
+        },
+        {
+          "id": "lubu",
+          "title": "Lü Bu, Diaochan, and a scheme",
+          "paragraphs": [
+            "In chapter eight, the official Wang Yun sets out to divide Dong Zhuo, the man in power, from Lü Bu, his formidable general. He promises Diaochan in marriage to Lü Bu, then sends her into Dong Zhuo’s household. Diaochan agrees to take part in the scheme. Remember Lü Bu’s skill in battle and Diaochan’s place in a struggle for power. When they turn up at school, watch how the show rewrites the circumstances of their meeting."
+          ]
+        },
+        {
+          "id": "adaptation",
+          "title": "Familiar names, school-day problems",
+          "paragraphs": [
+            "Two more names are worth knowing for their strategic minds. Zhuge Liang is the adviser Liu Bei recruits. Zhou Yu is a commander for the Sun family in Jiangdong. In the novel’s lead-up to Red Cliffs, they face a common enemy in Cao Cao while trying to work out what the other is thinking.",
+            "The 2009 series puts the Three Kingdoms cast in a school in the Silver Dimension. Liu Bei, Guan Yu, and Zhang Fei want to enroll at Dong Han Academy. Power comes with posts like principal and student council president. Even multiplication tables can stump a class. The familiar names help you spot a reference. How the characters handle school is something the show gets to decide."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "title": "A coin falls. Who is Liu Bei now?",
+      "short": "Silver’s First Episode",
+      "lead": "The first episode of the 2009 K.O.3an Guo brings two groups together by chance. One is getting ready for school. The other is just visiting.",
+      "sections": [
+        {
+          "id": "visit",
+          "title": "Four people go sightseeing",
+          "paragraphs": [
+            "Xiu from Iron brings Wang Da Dong, Wang Ya Se, and Ding Xiao Yu to Silver for a visit. Meanwhile, the local Liu Bei is swearing brotherhood with Guan Yu and Zhang Fei. The three intend to enroll at Dong Han Academy together. The visitors have no idea they are about to interrupt the ceremony."
+          ]
+        },
+        {
+          "id": "coin",
+          "title": "A dropped coin and a rolling boulder",
+          "paragraphs": [
+            "Da Dong drops a coin. It sets off a chain of collisions that sends a boulder rolling down and leaves the real Liu Bei badly injured. Only then does the group notice that the injured man looks exactly like Xiu. They have to get him help and deal with the effects of what they have done in Silver."
+          ]
+        },
+        {
+          "id": "stand-in",
+          "title": "Why Xiu stays behind",
+          "paragraphs": [
+            "The group makes a plan to take the real Liu Bei away for treatment. To preserve Silver’s order, Xiu reluctantly agrees to take his place for a while. Zhang Fei knows about the switch, while Guan Yu still thinks the man with them is his sworn elder brother. Some people know that face as Xiu. Others know it as Liu Bei."
+          ]
+        },
+        {
+          "id": "cast",
+          "title": "Use the cast guide to check names and worlds",
+          "paragraphs": [
+            "The cast guide shows the characters each actor plays across the series. When you see a familiar face, check the character’s name in this show and where they come from. Chen De Xiu plays the real Liu Bei as well as Xiu. When Xiu poses as Liu Bei, he is still the visitor from Iron. The guide also notes that Gui Long, another role played by Jiro Wang, shares Xia Tian’s body."
+          ]
+        }
+      ]
+    }
+  ]
+}
